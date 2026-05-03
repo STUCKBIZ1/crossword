@@ -170,6 +170,7 @@ function crosswordSolver(puzzle, words) {
 }
 
 
-const puzzle = '2000\n0...\n0...\n0...'
-const words = ['abba', 'assa']
-crosswordSolver(puzzle, words)
+// --- Test ---
+const puzzle = '2001\n0..0\n1000\n0..0';
+const words = ['casa', 'alan', 'ciao', 'anta'];
+crosswordSolver(puzzle, words);
